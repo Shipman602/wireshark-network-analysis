@@ -1,102 +1,52 @@
-# Network Traffic Analysis and Reconnaissance
+# James Shipman
 
-## Project Overview
+### Cybersecurity Graduate Student | IT & Digital Forensics
 
-This project demonstrates foundational network traffic analysis and reconnaissance using Wireshark and Nmap within a controlled virtualized laboratory environment.
+## About Me
 
-**Completed:** December 2026  
-**Project Type:** Academic Cybersecurity Lab
+I hold a Bachelor of Science in Psychology with an emphasis in Forensic Psychology and am currently pursuing a Master of Science in Cybersecurity at Grand Canyon University.
 
-## Technical Environment
+My professional interests include cybersecurity operations, digital forensics, network security, systems administration, and technical investigations.
 
-| Component | Configuration |
-|---|---|
-| Analysis System | Kali Linux |
-| Target System | Windows 10 |
-| Packet Analyzer | Wireshark |
-| Network Scanner | Nmap |
-| Capture Interface | eth0 |
+This portfolio documents my practical technical projects, laboratory exercises, and ongoing professional development.
 
-## Objectives
+## Education
 
-- Capture and analyze network traffic.
-- Identify IPv4 network endpoints.
-- Apply protocol-specific display filters.
-- Conduct authorized network reconnaissance.
-- Interpret network communication and filtering behavior.
-- Preserve packet capture evidence.
+- MS Cybersecurity — Grand Canyon University (In Progress)
+- BS Psychology, Forensic Psychology — Grand Canyon University (2026)
 
-## Methodology and Evidence
+## Technical Skills
 
-### 1. Network Traffic Capture
+- Windows and Linux
+- PowerShell and Linux command line
+- Wireshark
+- Nmap
+- Virtualization
+- Network traffic analysis
+- Cryptographic hashing
+- Computer troubleshooting
 
-Captured unfiltered network traffic through the Kali Linux eth0 interface, including DHCPv6 traffic.
+## Technical Projects
 
-![Network Traffic Capture](Wireshark%201.png)
+### [Network Traffic Analysis and Reconnaissance](https://github.com/Shipman602/wireshark-network-analysis)
 
-### 2. Endpoint Identification
+A controlled cybersecurity laboratory focused on network traffic analysis, protocol identification, and network reconnaissance.
 
-Used Wireshark IPv4 endpoint statistics to identify communicating devices within the laboratory environment.
+- Captured and analyzed network traffic using Wireshark.
+- Conducted authorized network reconnaissance using Nmap.
+- Examined ICMP, TCP, ARP, and DHCPv6 traffic.
+- Documented a packet capture containing 2,782 packets.
+- Interpreted network filtering and communication behavior.
 
-![IPv4 Endpoint Identification](Wireshark%202.png)
+**Tools:** Wireshark, Nmap, Kali Linux, Windows 10
 
-### 3. ICMP Analysis
+---
 
-Applied the `icmp` display filter to examine echo requests transmitted from Kali Linux to Windows 10. No corresponding echo replies were observed.
+## Professional Interests
 
-![ICMP Traffic Analysis](Wireshark%203.png)
-
-### 4. Network Reconnaissance
-
-Conducted an authorized Nmap service scan against the Windows 10 virtual machine.
-
-The scan identified 1,000 filtered TCP ports. These results did not establish whether the ports were open or closed.
-
-![Network Reconnaissance](Wireshark%204.png)
-
-### 5. TCP Analysis
-
-Applied the `tcp` display filter to isolate TCP traffic, including probes directed toward ports 135 and 445.
-
-![TCP Traffic Analysis](Wireshark%205.png)
-
-### 6. ARP Analysis
-
-Applied the `arp` display filter to examine local network address resolution requests and replies.
-
-![ARP Traffic Analysis](Wireshark%206.png)
-
-### 7. Packet Capture Preservation
-
-Saved and successfully reopened a packet capture containing 2,782 packets.
-
-![Saved Packet Capture](Wireshark%207.png)
-
-## Key Findings
-
-- Network reconnaissance activity remained observable despite the absence of responses from the target system.
-- Protocol-specific filtering improved visibility into network communication.
-- Filtered ports could not be conclusively classified as open or closed.
-- Packet timestamps can support incident timeline reconstruction.
-- Network reconnaissance alone does not establish malicious intent.
-
-## Skills Demonstrated
-
-| Technical Skill | Application |
-|---|---|
-| Wireshark | Packet capture and traffic analysis |
-| Nmap | Network reconnaissance |
-| TCP/IP | Protocol identification and analysis |
-| Linux | Network interface operations |
-| Evidence Preservation | Saving and reopening packet captures |
-| Security Analysis | Interpretation of network activity |
-| Technical Documentation | Reporting findings and supporting evidence |
-
-## Ethical Considerations
-
-All activities were conducted within an authorized educational laboratory environment. No unauthorized systems were targeted.
-
-## References
-
-- [Nmap Reference Guide](https://nmap.org/book/man.html)
-- [Wireshark User's Guide](https://www.wireshark.org/docs/wsug_html/)
+- Security Operations
+- Digital Forensics
+- Network Security
+- Incident Response
+- IT Infrastructure
+- Cybercrime Investigations
