@@ -32,19 +32,19 @@ This project demonstrates foundational network traffic analysis and reconnaissan
 
 Captured unfiltered network traffic through the Kali Linux eth0 interface, including DHCPv6 traffic.
 
-![Network Traffic Capture](01-packet-capture.png)
+![Network Traffic Capture](Wireshark%201.png)
 
 ### 2. Endpoint Identification
 
 Used Wireshark IPv4 endpoint statistics to identify communicating devices within the laboratory environment.
 
-![IPv4 Endpoint Identification](02-ipv4-endpoints.png)
+![IPv4 Endpoint Identification](Wireshark%202.png)
 
 ### 3. ICMP Analysis
 
 Applied the `icmp` display filter to examine echo requests transmitted from Kali Linux to Windows 10. No corresponding echo replies were observed.
 
-![ICMP Traffic Analysis](03-icmp-analysis.png)
+![ICMP Traffic Analysis](Wireshark%203.png)
 
 ### 4. Network Reconnaissance
 
@@ -52,25 +52,25 @@ Conducted an authorized Nmap service scan against the Windows 10 virtual machine
 
 The scan identified 1,000 filtered TCP ports. These results did not establish whether the ports were open or closed.
 
-![Network Reconnaissance](04-ip-filter.png)
+![Network Reconnaissance](Wireshark%204.png)
 
 ### 5. TCP Analysis
 
 Applied the `tcp` display filter to isolate TCP traffic, including probes directed toward ports 135 and 445.
 
-![TCP Traffic Analysis](05-tcp-analysis.png)
+![TCP Traffic Analysis](Wireshark%205.png)
 
 ### 6. ARP Analysis
 
 Applied the `arp` display filter to examine local network address resolution requests and replies.
 
-![ARP Traffic Analysis](06-arp-analysis.png)
+![ARP Traffic Analysis](Wireshark%206.png)
 
 ### 7. Packet Capture Preservation
 
 Saved and successfully reopened a packet capture containing 2,782 packets.
 
-![Saved Packet Capture](07-saved-capture.png)
+![Saved Packet Capture](Wireshark%207.png)
 
 ## Key Findings
 
@@ -95,11 +95,6 @@ Saved and successfully reopened a packet capture containing 2,782 packets.
 ## Ethical Considerations
 
 All activities were conducted within an authorized educational laboratory environment. No unauthorized systems were targeted.
-
-## References
-
-- [Nmap Reference Guide](https://nmap.org/book/man.html)
-- [Wireshark User's Guide](https://www.wireshark.org/docs/wsug_html/)within an authorized educational laboratory environment. No unauthorized systems were targeted.
 
 ## References
 
