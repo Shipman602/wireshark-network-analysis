@@ -26,19 +26,25 @@ This project demonstrates foundational network traffic analysis and reconnaissan
 - Interpret network communication and filtering behavior.
 - Preserve packet capture evidence.
 
-## Methodology
+## Methodology and Evidence
 
 ### 1. Network Traffic Capture
 
 Captured unfiltered network traffic through the Kali Linux eth0 interface, including DHCPv6 traffic.
 
+![Network Traffic Capture](01-packet-capture.png)
+
 ### 2. Endpoint Identification
 
 Used Wireshark IPv4 endpoint statistics to identify communicating devices within the laboratory environment.
 
+![IPv4 Endpoint Identification](02-ipv4-endpoints.png)
+
 ### 3. ICMP Analysis
 
 Applied the `icmp` display filter to examine echo requests transmitted from Kali Linux to Windows 10. No corresponding echo replies were observed.
+
+![ICMP Traffic Analysis](03-icmp-analysis.png)
 
 ### 4. Network Reconnaissance
 
@@ -46,17 +52,25 @@ Conducted an authorized Nmap service scan against the Windows 10 virtual machine
 
 The scan identified 1,000 filtered TCP ports. These results did not establish whether the ports were open or closed.
 
+![Network Reconnaissance](04-ip-filter.png)
+
 ### 5. TCP Analysis
 
 Applied the `tcp` display filter to isolate TCP traffic, including probes directed toward ports 135 and 445.
+
+![TCP Traffic Analysis](05-tcp-analysis.png)
 
 ### 6. ARP Analysis
 
 Applied the `arp` display filter to examine local network address resolution requests and replies.
 
+![ARP Traffic Analysis](06-arp-analysis.png)
+
 ### 7. Packet Capture Preservation
 
 Saved and successfully reopened a packet capture containing 2,782 packets.
+
+![Saved Packet Capture](07-saved-capture.png)
 
 ## Key Findings
 
@@ -68,18 +82,24 @@ Saved and successfully reopened a packet capture containing 2,782 packets.
 
 ## Skills Demonstrated
 
-- Network traffic analysis
-- Wireshark display filtering
-- Network reconnaissance
-- TCP/IP protocol analysis
-- Network endpoint identification
-- Packet capture preservation
-- Technical documentation
-- Security event interpretation
+| Technical Skill | Application |
+|---|---|
+| Wireshark | Packet capture and traffic analysis |
+| Nmap | Network reconnaissance |
+| TCP/IP | Protocol identification and analysis |
+| Linux | Network interface operations |
+| Evidence Preservation | Saving and reopening packet captures |
+| Security Analysis | Interpretation of network activity |
+| Technical Documentation | Reporting findings and supporting evidence |
 
 ## Ethical Considerations
 
 All activities were conducted within an authorized educational laboratory environment. No unauthorized systems were targeted.
+
+## References
+
+- [Nmap Reference Guide](https://nmap.org/book/man.html)
+- [Wireshark User's Guide](https://www.wireshark.org/docs/wsug_html/)within an authorized educational laboratory environment. No unauthorized systems were targeted.
 
 ## References
 
